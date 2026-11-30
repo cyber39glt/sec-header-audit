@@ -371,6 +371,7 @@ If this tool saved you some time, you can help keep it going:
 
 - ⭐ **Star the repo.** It is free and helps others find it.
 - ❤️ **[Show some love on Selar](https://selar.com/showlove/cyber39glt)**
+- 💳 **[Support me on Paystack](https://paystack.shop/pay/cyber39glt)**
 - 🐛 **Found a bug or have an idea?** Open an issue. That helps too!
 
 Thank you! 🙏
